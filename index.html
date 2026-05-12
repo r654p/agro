@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Emissões de Carbono</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Simulador de Emissões de Carbono</h1>
+        <p>Lavoura de Laranja</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Informações da Produção</h2>
+
+            <label>Área da plantação (hectares)</label>
+            <input type="number" id="area" placeholder="Ex: 50">
+
+            <label>Consumo de diesel por mês (litros)</label>
+            <input type="number" id="diesel" placeholder="Ex: 300">
+
+            <label>Uso de fertilizantes (kg)</label>
+            <input type="number" id="fertilizante" placeholder="Ex: 200">
+
+            <label>Quantidade de árvores plantadas</label>
+            <input type="number" id="arvores" placeholder="Ex: 100">
+
+            <button onclick="calcularCarbono()">
+                Calcular Emissões
+            </button>
+        </section>
+
+        <section class="resultado card">
+            <h2>Resultado</h2>
+
+            <p id="resultadoTexto">
+                Preencha os dados para calcular.
+            </p>
+
+            <div class="barra-container">
+                <div id="barra"></div>
+            </div>
+        </section>
+
+        <section class="card info">
+            <h2>🌍 Sustentabilidade</h2>
+
+            <p>
+                A agricultura sustentável busca produzir alimentos
+                preservando o meio ambiente. Na lavoura de laranja,
+                práticas como redução do uso de combustível,
+                plantio de árvores e manejo correto do solo ajudam
+                a diminuir as emissões de carbono.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Projeto desenvolvido para o Concurso Agrinho 2026
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
